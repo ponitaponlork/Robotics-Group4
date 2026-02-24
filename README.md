@@ -104,7 +104,7 @@ The system recognizes two QR code commands:
 ### Basic Execution
 
 ```bash
-python3 last.py
+python3 run.py
 ```
 
 ### Web UI Access
